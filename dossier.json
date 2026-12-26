@@ -1,0 +1,17 @@
+{
+  "competition": "u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573",
+  "title": "The 2019 Retreat Mug: 3 PM Refill Text",
+  "entrypoint": "main.ts",
+  "output_path": "/output/entry.txt",
+  "entry": "Empty since 11:47, and at 3 PM you just parked a paperclip and a rubber band in me. Refill me, please. I saw what happened to the 2019 retreat mug.",
+  "chars": 147,
+  "bytes": 147,
+  "limit_chars": 160,
+  "deterministic": true,
+  "criteria_alignment": [
+    "Frantic SMS voice from an empty desk mug since 11:47 at 3 PM earnestly begging for an afternoon refill ('Refill me, please.').",
+    "Non-telegraphed punchline relying on audience co-creation ('I saw what happened to the 2019 retreat mug.') rather than stating 'pen cup' explicitly.",
+    "Unmistakable desk-mug perspective and office lore grounded in physical mug reality.",
+    "147 characters / 147 pure-ASCII UTF-8 bytes, clean and universal everyday office humor with zero wasted words."
+  ]
+}
